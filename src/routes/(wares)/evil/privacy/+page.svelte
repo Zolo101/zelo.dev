@@ -1,21 +1,21 @@
 <article class="mx-auto max-w-3xl space-y-4 py-8 leading-relaxed">
     <h1 class="text-3xl font-bold">Evil Announcer Privacy Policy</h1>
-    <p>Last updated: 9 October 2026</p>
+    <p>Last updated: 8th November 2026</p>
 
     <p>
-        Evil Announcer is operated by Zelo101 for the HTwins Central Discord server. This policy
-        explains what information the bot processes, why it uses that information, where records are
-        kept, and how to contact us about your data.
+        <a href="/evil">Evil Announcer</a> is operated by Zelo101 for the
+        <a href="https://htwinscentr.al">HTwins Central</a> Discord server. This policy explains what
+        information the bot processes, why it uses that information, where records are kept, and how to
+        contact us about your data.
     </p>
     <p>
-        HTwins Central also uses Logbote, a separate bot with its own privacy policy. This policy
-        covers Evil Announcer, including its use of information obtained from other services for
-        moderation and ban appeals.
+        HTwins Central also uses <a href="https://docs.dunkyl.net/logbote/">Logbote</a>, a separate
+        bot with its own privacy policy. This policy only covers Evil Announcer.
     </p>
     <p>
         For privacy questions, help opting out of message-content tracking, or requests to correct
         or delete your data, email
-        <a class="underline" href="mailto:hello@zelo.dev">hello@zelo.dev</a>.
+        <a href="mailto:hello@zelo.dev">hello@zelo.dev</a>.
     </p>
 
     <h2 class="mt-8 text-2xl font-semibold">When We Process Data</h2>
@@ -55,10 +55,8 @@
         <li>
             <strong>Reports and support requests:</strong> We process the reporter's identity, their explanation,
             the reported message, and recent channel context so moderators can investigate, including
-            if the original messages are later deleted. The latest ten available messages in the relevant
-            channel can be included in a context image stored in Discord. Context can include messages
-            from people other than the reporter or reported member. A report's content and context image
-            are deleted when the report is resolved.
+            if the original messages are later deleted. A report's content and context are deleted when
+            the report is resolved.
         </li>
         <li>
             <strong>Reactions:</strong> The bot processes reactions for suggestion voting and moderation.
@@ -67,30 +65,14 @@
             a tracked reaction is removed within ten seconds.
         </li>
         <li>
-            <strong>Moderator selection:</strong> Report routing uses the configured moderator IDs
-            and their server nicknames and roles. It excludes moderators whose nickname includes
-            <code>on break</code> or <code>mod break</code>. The bot does not enable the Presence
-            intent, check online or client status, or track moderator activity for selection.
-        </li>
-        <li>
-            <strong>Ban appeals:</strong> We process appeal submissions, including usernames, email
-            addresses, appeal text, dates, the restriction being appealed, and staff votes
-            associated with moderators' Discord IDs. When a submitted appeal is processed, the bot
-            sends the appellant's Discord user ID to the warning-log bot's service at
-            <code>lgbt.dunkyl.net</code> and posts the returned moderation history alongside that appeal
-            for review. This service is operated by another community moderator for servers in the same
-            fandom or network as HTwins Central. These records can include information from those other
-            servers, network bans, and age-ban indicators. Evil Announcer does not provide staff with
-            a command to look up arbitrary users' histories; this lookup runs automatically as part of
-            the appeal workflow.
+            <strong>Ban appeals:</strong> We process appeal submissions made in the form. Additionally
+            when a submitted appeal is processed, the bot sends the appellant's Discord user ID to the
+            warning-log bot's service at Logbote and posts the returned moderation history alongside that
+            appeal for review. This service is operated by another community moderator for servers in
+            the same fandom or network as HTwins Central. These records can include information from those
+            other servers, network bans, and age-ban indicators.
         </li>
     </ul>
-    <p>
-        The deleted-media archive and emoji/sticker usage analytics are disabled. Evil Announcer no
-        longer uploads deleted attachments to Amazon S3 or collects new emoji/sticker usage totals
-        through those services. It also no longer runs the suggestion-link anti-boosting service.
-    </p>
-
     <h2 class="mt-8 text-2xl font-semibold">Where Information Is Stored and Shared</h2>
     <ul class="space-y-2">
         <li>
@@ -111,14 +93,10 @@
             is posted in Discord. Message content and rendered context images are not retained off-platform.
         </li>
         <li>
-            <strong>Google Sheets:</strong> Appeal submissions and staff votes are held in the spreadsheet
-            used for the ban-appeal workflow.
-        </li>
-        <li>
-            <strong>The warning-log bot's service:</strong> When processing a submitted ban appeal,
-            the appellant's Discord user ID is shared with <code>lgbt.dunkyl.net</code> to retrieve existing
-            moderation records for that appeal. Evil Announcer does not maintain its own off-platform
-            database of those warning and ban histories.
+            <strong>The warning-log bot's service:</strong> When processing a submitted ban appeal, the
+            appellant's Discord user ID is shared with Logbote to retrieve existing moderation records
+            for that appeal. Evil Announcer does not maintain its own off-platform database of those warning
+            and ban histories.
         </li>
     </ul>
     <p>
@@ -153,10 +131,6 @@
             Deleting the original message does not automatically delete copies already included in reports.
         </li>
         <li>
-            <strong>Appeal records:</strong> The bot does not automatically delete the Google Sheets record
-            when an appeal closes.
-        </li>
-        <li>
             <strong>In-memory data:</strong> Working caches are held in the bot's running process. Report
             routing does not collect presence data or maintain activity histories.
         </li>
@@ -185,24 +159,18 @@
             class="underline"
             href="https://support-dev.discord.com/hc/en-us/articles/8562894815383-Discord-Developer-Terms-of-Service"
             >Discord's terms</a
-        > or applicable law. Requests can also cover copies under our control in Discord reports and the
-        appeal spreadsheet. We may need to coordinate with a service provider for copies it holds on our
-        behalf. Independently operated services, including Logbote, have their own policies and request
-        processes.
-    </p>
-    <p>
-        Opting out of message-content tracking and requesting deletion of existing records are
-        separate choices. Moderators can also exclude themselves from report selection by including
-        <code>on break</code> or <code>mod break</code> in their server nickname.
+        > or applicable law. Requests can also cover copies under our control in Discord reports. We may
+        need to coordinate with a service provider for copies it holds on our behalf. Independently operated
+        services, including Logbote, have their own policies and request processes.
     </p>
 
     <h2 class="mt-8 text-2xl font-semibold">Security</h2>
     <p>
         We encrypt the API data we store off-platform at rest. We also use Discord channel and
         thread permissions to control access to moderation reports and account credentials to
-        restrict access to PocketBase and Google Sheets. No method of transmission or electronic
-        storage is completely secure. Contact us if you believe information handled by Evil
-        Announcer has been exposed or misused.
+        restrict access to PocketBase. No method of transmission or electronic storage is completely
+        secure. Contact us if you believe information handled by Evil Announcer has been exposed or
+        misused.
     </p>
 
     <h2 class="mt-8 text-2xl font-semibold">Changes to This Policy</h2>
@@ -211,3 +179,9 @@
         the updated policy and revise the date above.
     </p>
 </article>
+
+<style>
+    a {
+        text-decoration: underline;
+    }
+</style>
