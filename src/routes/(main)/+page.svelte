@@ -13,7 +13,7 @@
         <a href="/wips">projects im working on</a>
         right now, <a href="/wallpapers">free wallpapers</a>, and a <a href="/qa">Q&A</a>
         where you can ask me anything! Or, maybe you want to know more
-        <a href="/about">about me...?</a>
+        <a href="/about">about me?</a>
     </p>
     <img class="size-24 shrink-0 object-contain max-md:hidden" src={globe} alt="Globe" />
 </div>

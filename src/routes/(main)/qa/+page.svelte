@@ -91,7 +91,7 @@
         action={endpoint}
         onsubmit={submit}
     >
-        <label for="question" class="text-center">Ask me a question</label>
+        <label for="question" class="text-center">Ask me a question!</label>
         <textarea
             id="question"
             name="question"
