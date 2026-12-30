@@ -7,27 +7,29 @@
 </script>
 
 {#snippet wallpaperArticle(wallpaper: WallpaperItem)}
-    {@const date = new Date(wallpaper.date)
-        .toLocaleString("en-GB", {
-            year: "2-digit",
-            month: "short"
-        })
-        .replace(" ", " '")}
-    {@const newDate =
-        new Date(wallpaper.created).getTime() > new Date().getTime() - 1000 * 60 * 60 * 24 * 30 * 4}
-    {@const srcOG = wallpaper.media}
-    {@const src = wallpaper.mediaThumbnail}
+    {const date = $derived(
+        new Date(wallpaper.date)
+            .toLocaleString("en-GB", {
+                year: "2-digit",
+                month: "short"
+            })
+            .replace(" ", " '")
+    )}
+    {const newDate = $derived(
+        new Date(wallpaper.created).getTime() > Date.now() - 1000 * 60 * 60 * 24 * 30 * 4
+    )}
 
-    <a href={srcOG}>
+    <a href={wallpaper.media}>
         <div class="article h-fit items-stretch bg-white">
-            <div class="outline outline-violet-500 dark:outline-violet-400" class:new={newDate}>
+            <div class={["outline outline-violet-500 dark:outline-violet-400", { new: newDate }]}>
                 <div class="flex items-stretch bg-white dark:bg-black">
                     {#if newDate}
                         <div class="flex items-center">
                             <span
                                 class="h-full bg-yellow-300 px-2 font-medium tracking-widest text-black"
-                                >NEW!</span
                             >
+                                NEW!
+                            </span>
                         </div>
                     {/if}
                     <div
@@ -38,7 +40,7 @@
                     </div>
                 </div>
                 <SnapshotImage
-                    {src}
+                    src={wallpaper.mediaThumbnail}
                     alt={wallpaper.name}
                     class="h-full w-full object-cover"
                     sizes="(max-width: 767px) 100vw, 640px"

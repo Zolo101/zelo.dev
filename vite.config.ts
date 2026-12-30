@@ -13,6 +13,7 @@ export default defineConfig({
         enhancedImages(),
         sveltekit({
             adapter: adapter(),
+            compilerOptions: { runes: true },
             preprocess: vitePreprocess(),
             files: {
                 routes:

@@ -1,0 +1,9 @@
+{
+    "categories": { "correctness": "error" },
+    "env": { "browser": true, "node": true },
+    "rules": {
+        "no-unused-vars": ["error", { "argsIgnorePattern": "^_", "varsIgnorePattern": "^_" }],
+        "svelte/no-at-html-tags": "error",
+        "svelte/require-each-key": "error"
+    }
+}

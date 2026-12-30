@@ -1,10 +1,2 @@
 allowBuilds:
     sharp: true
-
-# typescript-eslint still uses the TypeScript 6 compiler API.
-overrides:
-    "typescript-eslint@8>typescript:peer": "-"
-packageExtensions:
-    typescript-eslint@8:
-        dependencies:
-            typescript: 6.0.3

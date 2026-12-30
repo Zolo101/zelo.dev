@@ -3,10 +3,8 @@
     import type { LayoutProps } from "./$types";
     import favicon from "#lib/assets/favicon.png";
     import Logo from "#lib/assets/zelo_logo.svelte";
-    import github from "#lib/assets/logos/github.svg";
-    import bluesky from "#lib/assets/logos/bluesky.svg";
     import { onNavigate } from "$app/navigation";
-    let { data, children }: LayoutProps = $props();
+    let { children }: LayoutProps = $props();
 
     // view transition
     onNavigate((navigation) => {

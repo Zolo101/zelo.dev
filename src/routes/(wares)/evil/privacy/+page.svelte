@@ -4,9 +4,9 @@
 
     <p>
         <a href="/evil">Evil Announcer</a> is operated by Zelo101 for the
-        <a href="https://htwinscentr.al">HTwins Central</a> Discord server. This policy explains what
-        information the bot processes, why it uses that information, where records are kept, and how to
-        contact us about your data.
+        <a href="https://htwinscentr.al">HTwins Central</a> Discord server. This policy explains
+        what information the bot processes, why it uses that information, where records are kept,
+        and how to contact us about your data.
     </p>
     <p>
         HTwins Central also uses <a href="https://docs.dunkyl.net/logbote/">Logbote</a>, a separate
@@ -39,64 +39,69 @@
             <code>@OFF</code> mention protection, and moderation actions.
         </li>
         <li>
-            <strong>Newcomer progress:</strong> A newcomer's user ID, message count, newcomer/established
-            status, and record timestamps are used to manage onboarding and the "New" role, which restricts
-            file uploads and embeds. We retain records of completed onboarding so members do not need
-            to repeat it if they leave and later rejoin. Message text is not stored in the newcomer record.
+            <strong>Newcomer progress:</strong> A newcomer's user ID, message count,
+            newcomer/established status, and record timestamps are used to manage onboarding and the
+            "New" role, which restricts file uploads and embeds. We retain records of completed
+            onboarding so members do not need to repeat it if they leave and later rejoin. Message
+            text is not stored in the newcomer record.
         </li>
         <li>
             <strong>Messages and attachments:</strong> The bot processes message text, attachment
             and embed information, mentions, channel and message IDs, timestamps, and author
             information for posting rules, including PluralKit rule reminders, <code>@OFF</code>
-            mention protection, detection of suspected compromised accounts, adaptive slowmode, and member
-            reports. A notice sent to the author of an
-            <code>@OFF</code> violation can include their original message text and attachment links.
+            mention protection, detection of suspected compromised accounts, adaptive slowmode, and
+            member reports. A notice sent to the author of an
+            <code>@OFF</code> violation can include their original message text and attachment
+            links.
         </li>
         <li>
-            <strong>Reports and support requests:</strong> We process the reporter's identity, their explanation,
-            the reported message, and recent channel context so moderators can investigate, including
-            if the original messages are later deleted. A report's content and context are deleted when
-            the report is resolved.
+            <strong>Reports and support requests:</strong> We process the reporter's identity, their
+            explanation, the reported message, and recent channel context so moderators can
+            investigate, including if the original messages are later deleted. A report's content
+            and context are deleted when the report is resolved.
         </li>
         <li>
-            <strong>Reactions:</strong> The bot processes reactions for suggestion voting and moderation.
-            To help staff investigate abuse involving quickly removed reactions, it temporarily caches
-            reaction information and can log a user's identity, the reaction, and a message link when
-            a tracked reaction is removed within ten seconds.
+            <strong>Reactions:</strong> The bot processes reactions for suggestion voting and
+            moderation. To help staff investigate abuse involving quickly removed reactions, it
+            temporarily caches reaction information and can log a user's identity, the reaction, and
+            a message link when a tracked reaction is removed within ten seconds.
         </li>
         <li>
-            <strong>Ban appeals:</strong> We process appeal submissions made in the form. Additionally
-            when a submitted appeal is processed, the bot sends the appellant's Discord user ID to the
-            warning-log bot's service at Logbote and posts the returned moderation history alongside that
-            appeal for review. This service is operated by another community moderator for servers in
-            the same fandom or network as HTwins Central. These records can include information from those
-            other servers, network bans, and age-ban indicators.
+            <strong>Ban appeals:</strong> We process appeal submissions made in the form.
+            Additionally when a submitted appeal is processed, the bot sends the appellant's Discord
+            user ID to the warning-log bot's service at Logbote and posts the returned moderation
+            history alongside that appeal for review. This service is operated by another community
+            moderator for servers in the same fandom or network as HTwins Central. These records can
+            include information from those other servers, network bans, and age-ban indicators.
         </li>
     </ul>
     <h2 class="mt-8 text-2xl font-semibold">Where Information Is Stored and Shared</h2>
     <ul class="space-y-2">
         <li>
-            <strong>Discord:</strong> Reports, channel-context images, reaction logs, moderation alerts,
-            and appeal information are posted to the configured staff channels. Support threads can include
-            the member requesting help and moderators. Access follows Discord's channel and thread permissions.
+            <strong>Discord:</strong> Reports, channel-context images, reaction logs, moderation
+            alerts, and appeal information are posted to the configured staff channels. Support
+            threads can include the member requesting help and moderators. Access follows Discord's
+            channel and thread permissions.
         </li>
         <li>
-            <strong>Our bot host and PocketBase database:</strong> PocketBase stores newcomer progress
-            and records of completed onboarding, not message content. The bot processes message content
-            in memory without storing it off-platform. Report-context payloads are prepared in memory
-            and sent directly to the rendering service without being written to a local file.
+            <strong>Our bot host and PocketBase database:</strong> PocketBase stores newcomer
+            progress and records of completed onboarding, not message content. The bot processes
+            message content in memory without storing it off-platform. Report-context payloads are
+            prepared in memory and sent directly to the rendering service without being written to a
+            local file.
         </li>
         <li>
-            <strong>Amazon Web Services:</strong> When a report-context image is requested, the latest
-            ten messages available in the relevant channel, including message and author information,
-            are sent to an AWS-hosted rendering service for temporary processing. The resulting image
-            is posted in Discord. Message content and rendered context images are not retained off-platform.
+            <strong>Amazon Web Services:</strong> When a report-context image is requested, the
+            latest ten messages available in the relevant channel, including message and author
+            information, are sent to an AWS-hosted rendering service for temporary processing. The
+            resulting image is posted in Discord. Message content and rendered context images are
+            not retained off-platform.
         </li>
         <li>
-            <strong>The warning-log bot's service:</strong> When processing a submitted ban appeal, the
-            appellant's Discord user ID is shared with Logbote to retrieve existing moderation records
-            for that appeal. Evil Announcer does not maintain its own off-platform database of those warning
-            and ban histories.
+            <strong>The warning-log bot's service:</strong> When processing a submitted ban appeal,
+            the appellant's Discord user ID is shared with Logbote to retrieve existing moderation
+            records for that appeal. Evil Announcer does not maintain its own off-platform database
+            of those warning and ban histories.
         </li>
     </ul>
     <p>
@@ -113,26 +118,27 @@
     </p>
     <ul class="space-y-2">
         <li>
-            <strong>Newcomer records:</strong> If you leave before completing onboarding, the bot deletes
-            your progress record when it receives your leave event. If you have completed onboarding,
-            we retain your record after you leave so you do not need to repeat onboarding if you rejoin.
-            You can request deletion of that record at any time. Leaving does not automatically erase
-            separate reports, appeals, or moderation logs.
+            <strong>Newcomer records:</strong> If you leave before completing onboarding, the bot
+            deletes your progress record when it receives your leave event. If you have completed
+            onboarding, we retain your record after you leave so you do not need to repeat
+            onboarding if you rejoin. You can request deletion of that record at any time. Leaving
+            does not automatically erase separate reports, appeals, or moderation logs.
         </li>
         <li>
-            <strong>Report-context payloads:</strong> These are processed temporarily without retaining
-            message content or context images off-platform. The rendered image is posted in Discord and
-            follows the report handling described below.
+            <strong>Report-context payloads:</strong> These are processed temporarily without
+            retaining message content or context images off-platform. The rendered image is posted
+            in Discord and follows the report handling described below.
         </li>
         <li>
-            <strong>Discord reports and support threads:</strong> Resolving a report deletes its displayed
-            content and attachments, including the context image. Staff can also delete support threads.
-            Unresolved reports and separate logs are not subject to a fixed automatic expiry in the bot.
-            Deleting the original message does not automatically delete copies already included in reports.
+            <strong>Discord reports and support threads:</strong> Resolving a report deletes its
+            displayed content and attachments, including the context image. Staff can also delete
+            support threads. Unresolved reports and separate logs are not subject to a fixed
+            automatic expiry in the bot. Deleting the original message does not automatically delete
+            copies already included in reports.
         </li>
         <li>
-            <strong>In-memory data:</strong> Working caches are held in the bot's running process. Report
-            routing does not collect presence data or maintain activity histories.
+            <strong>In-memory data:</strong> Working caches are held in the bot's running process.
+            Report routing does not collect presence data or maintain activity histories.
         </li>
     </ul>
     <p>
@@ -144,10 +150,10 @@
     <h2 class="mt-8 text-2xl font-semibold">Your Choices and Requests</h2>
     <p>
         You can opt out of having your message content data tracked. Email
-        <a class="underline" href="mailto:hello@zelo.dev">hello@zelo.dev</a> for help opting out, to ask
-        about your data, or to request its correction or deletion. Include your Discord user ID and enough
-        detail to identify your request. We may need to verify that the request concerns your data. Do
-        not send your Discord password or account token.
+        <a class="underline" href="mailto:hello@zelo.dev">hello@zelo.dev</a> for help opting out, to
+        ask about your data, or to request its correction or deletion. Include your Discord user ID
+        and enough detail to identify your request. We may need to verify that the request concerns
+        your data. Do not send your Discord password or account token.
     </p>
     <p>
         Correction and deletion requests are handled manually by the operator. For newcomer data, we
@@ -158,10 +164,12 @@
         <a
             class="underline"
             href="https://support-dev.discord.com/hc/en-us/articles/8562894815383-Discord-Developer-Terms-of-Service"
-            >Discord's terms</a
-        > or applicable law. Requests can also cover copies under our control in Discord reports. We may
-        need to coordinate with a service provider for copies it holds on our behalf. Independently operated
-        services, including Logbote, have their own policies and request processes.
+        >
+            Discord's terms
+        </a> or applicable law. Requests can also cover copies under our control in Discord reports.
+        We may need to coordinate with a service provider for copies it holds on our behalf.
+        Independently operated services, including Logbote, have their own policies and request
+        processes.
     </p>
 
     <h2 class="mt-8 text-2xl font-semibold">Security</h2>

@@ -1,5 +1,5 @@
 <script lang="ts">
-    import type { PageProps } from './$types';
+    import type { PageProps } from "./$types";
 
     let { data }: PageProps = $props();
     const { artifacts } = $derived(data);
@@ -10,12 +10,8 @@
 </script>
 
 {#snippet artifact(artifact: PostItem)}
-    {@const title = getTitle(artifact.created)}
-    {@const href = artifact.media
-        ? artifact.media
-        : artifact.link}
-    <a target="_blank" href={href}>
-        <span class="artifact">{title}</span>
+    <a target="_blank" href={artifact.media || artifact.link}>
+        <span class="artifact">{getTitle(artifact.created)}</span>
         {#if artifact.alt}
             <span class="alt" title={artifact.alt}>?</span>
         {/if}
@@ -40,12 +36,11 @@
     </div>
     <div>
         <span style="opacity: 0.1;">dd/mm/yy</span>
-        {#each artifacts as a}
+        {#each artifacts as a (a.id)}
             {@render artifact(a)}
         {/each}
     </div>
-    <div class="display">
-    </div>
+    <div class="display"></div>
 </section>
 
 <style>
@@ -63,7 +58,7 @@
 
     a {
         color: var(--color-violet-500);
-        
+
         &:hover {
             color: var(--color-violet-100);
         }
@@ -81,7 +76,7 @@
     :global(footer) {
         display: none;
     }
-    
+
     :global(nav rect) {
         fill: none;
     }

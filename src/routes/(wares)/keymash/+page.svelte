@@ -29,7 +29,6 @@
     };
 
     const RepetitionTest: TestGrader = (keymash: string) => {
-        // eslint-disable-next-line svelte/prefer-svelte-reactivity
         const charMap: Map<string, number> = new Map();
         for (const char of keymash) {
             if (charMap.has(char)) {
@@ -213,8 +212,9 @@
                     bind:this={counterButton}
                     onclick={startPreTest}
                     class="my-3 rounded-xs px-2.5 py-1 ring-1 ring-violet-500"
-                    >Start! (Space)</button
                 >
+                    Start! (Space)
+                </button>
                 <p bind:this={countdown} class="text-center text-9xl">...</p>
             </div>
             <div>
@@ -224,8 +224,8 @@
                     keymashing! You will have 700 milliseconds and it will be graded based on three
                     factors.
                     <br /><br />
-                    You do not need to click on the input box at the start; it will automatically focus
-                    once the timer begins.
+                    You do not need to click on the input box at the start; it will automatically
+                    focus once the timer begins.
                 </p>
                 <hr class="mt-2 mb-4 border-violet-300 dark:border-violet-900" />
                 {@render test_list(results)}

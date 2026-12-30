@@ -14,10 +14,6 @@
             day: "numeric"
         });
     };
-
-    const getCorkboardLink = () => {};
-    const getMastodonLink = () => {};
-    const copyLink = () => {};
 </script>
 
 <!-- TODO: Figure out how to create a seperate layout page for /news -->
@@ -30,14 +26,12 @@
                 src={getNewsThumbnail}
                 autoplay
                 muted
-                loop><track kind="captions" src="" /></video
+                loop
             >
+                <track kind="captions" src="" />
+            </video>
         {:else}
-            <img
-                alt=""
-                class="h-30 w-full rounded-xs object-contain"
-                src={getNewsThumbnail}
-            />
+            <img alt="" class="h-30 w-full rounded-xs object-contain" src={getNewsThumbnail} />
         {/if}
     </div>
     <h1 class="text-7xl font-black">{news.header}</h1>
@@ -51,6 +45,7 @@
     <!--            </div>-->
     <!--        </section>-->
     <div class="text-xl" id="article">
+        <!-- oxlint-disable-next-line svelte/no-at-html-tags -- Publisher-authored article. -->
         {@html news.article}
     </div>
 </section>

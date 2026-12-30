@@ -11,18 +11,18 @@
         <em>Royal Holloway</em>.
     </p>
     <p>
-        I'm interested in computer graphics, <ExternalLink href="https://ant.zelo.dev"
-            >cellular automata</ExternalLink
-        >, and deep learning!
+        I'm interested in computer graphics, <ExternalLink href="https://ant.zelo.dev">
+            cellular automata
+        </ExternalLink>, and deep learning!
     </p>
     <br />
     <p>
         Wanna talk? Send me <a href="mailto:hello@zelo.dev">an email!</a> Or you can reach me on
-        <span class="text-purple-400"
-            ><img src={discord} alt="Discord Icon" class="inline h-6 w-6 bg-indigo-500 p-0.5" />
+        <span class="text-purple-400">
+            <img src={discord} alt="Discord Icon" class="inline h-6 w-6 bg-indigo-500 p-0.5" />
             discord
-            <em class="text-base">(@zelo101)</em></span
-        >, <ExternalLink href="https://bsky.app/profile/zelo.dev">bluesky</ExternalLink> and
+            <em class="text-base">(@zelo101)</em>
+        </span>, <ExternalLink href="https://bsky.app/profile/zelo.dev">bluesky</ExternalLink> and
         <ExternalLink href="https://github.com/Zolo101">github</ExternalLink>.
     </p>
     <!-- <br /> -->
@@ -59,13 +59,17 @@
 <p>I have a button you can use to link my site if you want (make sure to hotlink!)</p> -->
 
     <br />
-    <span class="text-xs"
-        >This site was made using
+    <span class="text-xs">
+        This site was made using
         <ExternalLink href="https://svelte.dev/">Svelte</ExternalLink> + <ExternalLink
-            href="https://tailwindcss.com/">Tailwind</ExternalLink
-        > + <ExternalLink href="https://pixijs.com/">PixiJS</ExternalLink>, in <ExternalLink
-            href="https://code.visualstudio.com/">VS Code</ExternalLink
-        >.
+            href="https://tailwindcss.com/"
+        >
+            Tailwind
+        </ExternalLink> + <ExternalLink href="https://pixijs.com/">PixiJS</ExternalLink>, in <ExternalLink
+            href="https://code.visualstudio.com/"
+        >
+            VS Code
+        </ExternalLink>.
     </span>
 </div>
 

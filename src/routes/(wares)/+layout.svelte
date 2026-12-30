@@ -3,10 +3,8 @@
     import type { LayoutProps } from "./$types";
     import favicon from "#lib/assets/favicon.png";
     import Logo from "#lib/assets/zelo_logo.svelte";
-    import github from "#lib/assets/logos/github.svg";
-    import bluesky from "#lib/assets/logos/bluesky.svg";
     import { onNavigate } from "$app/navigation";
-    let { data, children }: LayoutProps = $props();
+    let { children }: LayoutProps = $props();
 
     // view transition
     onNavigate((navigation) => {
@@ -40,19 +38,6 @@
     />
 </svelte:head>
 
-{#snippet pages()}
-    <div class="pages flex gap-10 text-violet-500 max-xl:text-2xl max-lg:flex-wrap">
-        <a href="/">wares</a>
-        <a href="/wips">whatevers</a>
-        <a href="/wallpapers">wallpapers</a>
-        <!-- <a href="/blog">blog</a> -->
-        <a href="/qa">q&a</a>
-        <a href="/about">about me</a>
-        <!-- <a href="/branding">branding</a> -->
-        <!-- <a class="corkboard" href="https://corkboard.zelo.dev/">corkboard</a> -->
-    </div>
-{/snippet}
-
 <!-- TODO: Hamburger menu for mobile ASAP. -->
 <div class="page-shell">
     <main class="dark:bg-violet-990 container m-auto bg-violet-100 max-lg:px-5 lg:px-20 lg:py-5">
@@ -60,7 +45,6 @@
         <nav class="flex items-center gap-2 p-2 text-xl max-lg:flex-col lg:items-end lg:gap-5">
             <Logo width={96} height={40} textFill="#ede9fe" backgroundFill="#7B00FF" />
             <div class="flex w-full max-lg:justify-center max-md:hidden">
-                <!-- {@render pages()} -->
                 <!-- it aint useless! -->
                 <!-- <a href="/">{"<go back to main site"}</a> -->
             </div>

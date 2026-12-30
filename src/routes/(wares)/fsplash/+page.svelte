@@ -1,9 +1,4 @@
 <script lang="ts">
-    import ExternalLink from "#lib/components/ExternalLink.svelte";
-    import type { PageProps } from "./$types";
-
-    let { data }: PageProps = $props();
-
     const fsplash = (hour: number, minute: number) => {
         return `hsl(${(minute / 60) * 360}deg 100% ${Math.sin(hour / 5 + 5.5) * 100})`;
     };
@@ -28,9 +23,9 @@
 
 <p></p>
 
-<button class="rounded bg-purple-800 px-4 py-2 font-bold text-white"
-    >Calculate Daytime and Nighttime</button
->
+<button class="rounded bg-purple-800 px-4 py-2 font-bold text-white">
+    Calculate Daytime and Nighttime
+</button>
 
 <hr class="my-4 border-violet-300 dark:border-violet-900" />
 
@@ -38,15 +33,14 @@
     <span
         class="my-auto px-4 py-2 text-center text-sm font-bold"
         style="background-color: {fsplash(hours, minutes)}"
-        >{hours}:{minutes.toString().padStart(2, "0")}</span
     >
+        {hours}:{minutes.toString().padStart(2, "0")}
+    </span>
 {/snippet}
 
 <section class="fsplashes tabular-nums">
-    {#each new Array((24 * 60) / interval) as _, i (i)}
-        {@const minutes = (i * interval) % 60}
-        {@const hours = Math.floor((i * interval) / 60)}
-        {@render acolour(hours, minutes)}
+    {#each new Array((24 * 60) / interval).keys() as i (i)}
+        {@render acolour(Math.floor((i * interval) / 60), (i * interval) % 60)}
     {/each}
 </section>
 

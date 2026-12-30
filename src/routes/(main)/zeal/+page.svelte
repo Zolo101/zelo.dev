@@ -43,6 +43,7 @@
             {/if}
         </div>
         <div>
+            <!-- oxlint-disable-next-line svelte/no-at-html-tags -- Publisher-authored rich text. -->
             {@html zeal.content}
         </div>
     </div>

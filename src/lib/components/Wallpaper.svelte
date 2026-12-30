@@ -12,13 +12,14 @@
         aria-label={wallpaper.name}
         target="_blank"
         rel="noopener noreferrer"
-        ><SnapshotImage
+    >
+        <SnapshotImage
             class={`h-[256px] w-[256px] object-cover transition-transform active:scale-95 ${wallpaper.info ? "background-info" : ""}`}
             sizes="256px"
             src={wallpaper.mediaSquareThumbnail}
             alt={wallpaper.name}
-        /></a
-    >
+        />
+    </a>
     <div class="flex justify-between">
         <div class="flex flex-col">
             {#if wallpaper.madeIn.startsWith("blender")}

@@ -296,11 +296,6 @@ export default {
         }
         app.stage.addChild(nodeContainer);
 
-        // eslint-disable-next-line @typescript-eslint/no-unused-vars
-        const debug = (at: number, content: unknown) => {
-            if (Math.random() < at) console.log(content);
-        };
-
         // old
         // arrangeRadially(nodes, 0, 0, 30, 30, 0.4);
 

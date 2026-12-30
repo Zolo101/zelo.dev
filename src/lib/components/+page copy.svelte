@@ -78,8 +78,10 @@
 
 <p>
     This is a modified version of TodePond's <ExternalLink
-        href="https://www.todepond.com/lab/splash/">splash</ExternalLink
-    > but using oklab.
+        href="https://www.todepond.com/lab/splash/"
+    >
+        splash
+    </ExternalLink> but using oklab.
 </p>
 <p>I call it... analog colour.</p>
 
@@ -92,16 +94,20 @@
 {#snippet acolour(i: number)}
     <span
         class="my-auto px-4 py-2 text-center text-xl font-bold"
-        style="background-color: {fsplash(i)}">{i.toString().padStart(3, "0")}</span
+        style="background-color: {fsplash(i)}"
     >
+        {i.toString().padStart(3, "0")}
+    </span>
 {/snippet}
 
 <section class="fsplashes tabular-nums">
-    {#each new Array(1000) as _, i (i)}
+    {#each new Array(1000).keys() as i (i)}
         <span
             class="my-auto px-4 py-2 text-center text-xl font-bold"
-            style="background-color: {fsplash(i)}">{i.toString().padStart(3, "0")}</span
+            style="background-color: {fsplash(i)}"
         >
+            {i.toString().padStart(3, "0")}
+        </span>
     {/each}
 </section>
 

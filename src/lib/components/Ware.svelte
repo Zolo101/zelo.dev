@@ -138,25 +138,28 @@
 
 <a href={ware.link} aria-label={ware.name}>
     <div
-        class="article relative h-full bg-white text-xl"
-        class:new={newDate}
-        class:updated={newUpdatedDate}
+        class={[
+            "article relative h-full bg-white text-xl",
+            { new: newDate, updated: newUpdatedDate }
+        ]}
     >
         <div class="flex items-stretch bg-white dark:bg-black">
             {#if newDate}
                 <div class="flex items-center">
                     <span
                         class="rainbow h-full bg-indigo-300 px-2 font-medium tracking-widest dark:bg-indigo-500"
-                        >NEW</span
                     >
+                        NEW
+                    </span>
                 </div>
             {/if}
             {#if newUpdatedDate}
                 <div class="flex items-center">
                     <span
                         class="rainbow h-full bg-violet-300 px-2 font-medium tracking-widest dark:bg-violet-500"
-                        >UPDATE</span
                     >
+                        UPDATE
+                    </span>
                 </div>
             {/if}
             <div class="flex w-full justify-between tracking-wider text-black dark:text-white">

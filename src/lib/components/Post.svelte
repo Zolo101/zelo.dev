@@ -1,36 +1,21 @@
 <script lang="ts">
-    export let artifact: PostItem;
+    let { artifact }: { artifact: PostItem } = $props();
 
-    let title = new Date(artifact.created).toLocaleString("DE", { dateStyle: "short" });
-    let href = artifact.media ? artifact.media : artifact.link;
-
-    let notice = artifact.alt ? "(?)" : "";
-
-    let type = "unknown";
-    if (
-        artifact.media.endsWith(".png") ||
-        artifact.media.endsWith(".jpg") ||
-        artifact.media.endsWith(".webp")
-    ) {
-        type = "image";
-    } else if (artifact.media.endsWith(".webm") || artifact.media.endsWith(".mp4")) {
-        type = "video";
-    } else if (artifact.media.endsWith(".gif")) {
-        type = "animation";
-    } else if (artifact.link) {
-        type = "link";
-    }
+    const title = $derived(new Date(artifact.created).toLocaleString("DE", { dateStyle: "short" }));
+    const type = $derived.by(() => {
+        const { media, link } = artifact;
+        if (/\.(png|jpg|webp)$/.test(media)) return "image";
+        if (/\.(webm|mp4)$/.test(media)) return "video";
+        if (media.endsWith(".gif")) return "animation";
+        return link ? "link" : "unknown";
+    });
 </script>
 
 <div>
-    <a target="_blank" {href}>
+    <a target="_blank" href={artifact.media || artifact.link}>
         <span class="type-{type}">{title}</span>
         {#if artifact.alt}
-            <span class="text-cyan-800 dark:text-cyan-500" title={artifact.alt}>{notice}</span>
+            <span class="text-cyan-800 dark:text-cyan-500" title={artifact.alt}>(?)</span>
         {/if}
     </a>
-
-    <!--{#if note}-->
-    <!--    <span class="underline text-cyan-800 dark:text-cyan-500" title={note}>{notice}</span>-->
-    <!--{/if}-->
 </div>

@@ -60,7 +60,7 @@
 </script>
 
 {#snippet QA(qa: (typeof questions)[number])}
-    {@const date = new Date(qa.created).toLocaleString("DE", { dateStyle: "short" })}
+    {const date = $derived(new Date(qa.created).toLocaleString("DE", { dateStyle: "short" }))}
     <section
         class="mb-4 flex gap-5 transition-colors hover:bg-gray-100/50 hover:ring hover:ring-violet-300/50 md:p-2 dark:hover:bg-gray-900/50"
     >
@@ -74,8 +74,7 @@
                 <p class="text-right text-lg">{date}</p>
             </div>
             <div class="answer max-w-2xl overflow-x-auto p-4 text-xl text-black dark:text-white">
-                <!-- Answers contain publisher-authored rich text. -->
-                <!-- eslint-disable-next-line svelte/no-at-html-tags -->
+                <!-- oxlint-disable-next-line svelte/no-at-html-tags -- Publisher-authored answers. -->
                 {@html qa.answer}
             </div>
         </div>
@@ -98,8 +97,7 @@
             required
             minlength="5"
             maxlength="1000"
-            disabled={sending}
-        ></textarea>
+            disabled={sending}></textarea>
         <button
             type="submit"
             disabled={!ready || sending}

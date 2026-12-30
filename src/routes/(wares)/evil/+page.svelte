@@ -1,9 +1,5 @@
 <script lang="ts">
     import evil from "#lib/assets/EA.png?enhanced";
-
-    import type { PageProps } from "./$types";
-
-    let { data }: PageProps = $props();
 </script>
 
 <svelte:head>
@@ -27,8 +23,10 @@
         Evil Announcer is a bot made by <a
             href="https://zelo.dev"
             target="_blank"
-            rel="noopener noreferrer">zelo</a
-        > to help users and moderators in HTwins Central.
+            rel="noopener noreferrer"
+        >
+            zelo
+        </a> to help users and moderators in HTwins Central.
     </p>
     <div>
         <a href="/evil/docs" data-sveltekit-reload>Docs</a>
