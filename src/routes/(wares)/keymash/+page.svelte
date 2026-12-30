@@ -80,8 +80,8 @@
         return tests.map((test) => test(keymash));
     };
 
-    const blankAllTests = (): [string, GradeScore][] => {
-        return tests.map((test) => test("")).map((result) => [result[0], 0 as GradeScore]);
+    const blankAllTests = (): TestResult[] => {
+        return tests.map((test) => [test("")[0], 0]);
     };
 
     let running = false;
@@ -90,7 +90,8 @@
     let countdown: HTMLParagraphElement;
     let results = $state(blankAllTests());
 
-    type TestGrader = (keymash: string) => [string, GradeScore, string?];
+    type TestResult = [string, GradeScore, string?];
+    type TestGrader = (keymash: string) => TestResult;
     type GradeScore = 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9;
     const Grades: Map<GradeScore, string> = new Map([
         [9, "A"],
@@ -104,7 +105,7 @@
         [1, "F---"],
         [0, "N/A"]
     ]);
-    const meanGrade = (results: ReturnType<TestGrader>[]) =>
+    const meanGrade = (results: TestResult[]) =>
         Math.round(
             results.map((result) => result[1]).reduce((a, b) => (a + b) as GradeScore) /
                 results.length
@@ -177,13 +178,13 @@
     </p>
 {/snippet}
 
-{#snippet total_grade(results)}
+{#snippet total_grade(results: TestResult[])}
     <div class="mb-12 text-center text-5xl">
         <span class="mr-2">Final Grade: </span>{@render grade_text(meanGrade(results))}
     </div>
 {/snippet}
 
-{#snippet test_list(results)}
+{#snippet test_list(results: TestResult[])}
     <div class="tests">
         {#each results as result, i (i)}
             {@render test(result[0], result[1], result[2])}
@@ -199,7 +200,6 @@
 <header></header>
 <main class="app">
     <div class="counter">
-        {@render grade_text(results)}
         {@render total_grade(results)}
         <div class="grid items-center justify-items-center gap-4 max-md:grid-rows-2 md:grid-cols-2">
             <div>

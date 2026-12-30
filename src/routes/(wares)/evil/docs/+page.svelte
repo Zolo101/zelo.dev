@@ -2,16 +2,6 @@
     <title>Evil Announcer Docs - HTwins Central</title>
 </svelte:head>
 
-<!-- e.g. /mod -->
-{#snippet command()}
-    <section id="name">
-        <h2></h2>
-    </section>
-{/snippet}
-
-<!-- e.g. Report message -->
-{#snippet interaction()}{/snippet}
-
 <h1>Commands</h1>
 <h2>/mod</h2>
 <p>

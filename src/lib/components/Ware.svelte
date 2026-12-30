@@ -1,4 +1,4 @@
-<script module>
+<script module lang="ts">
     let by = 1;
     function snap(n: number, to: number) {
         return Math.round(n / to) * to;
@@ -23,10 +23,10 @@
 </script>
 
 <script lang="ts">
-    import animations from "$lib/animations";
-    import dither from "$lib/shaders/dither/dither";
+    import animations from "#lib/animations.ts";
+    import dither from "#lib/shaders/dither/dither.ts";
     import { Container, Application, Filter } from "pixi.js";
-    import loading_animation from "$lib/assets/loading_scan.webp";
+    import loading_animation from "#lib/assets/loading_scan.webp";
     import type { Attachment } from "svelte/attachments";
     import { fade } from "svelte/transition";
 

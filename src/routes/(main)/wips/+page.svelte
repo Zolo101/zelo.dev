@@ -1,5 +1,5 @@
 <script lang="ts">
-    import Ware from "$lib/components/Ware.svelte";
+    import Ware from "#lib/components/Ware.svelte";
     import type { PageProps } from "./$types";
 
     let { data }: PageProps = $props();

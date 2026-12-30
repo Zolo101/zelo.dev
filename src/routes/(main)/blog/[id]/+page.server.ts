@@ -1,4 +1,4 @@
-import { getContent } from "$lib/server/content";
+import { getContent } from "#lib/server/content.ts";
 import { error } from "@sveltejs/kit";
 import type { EntryGenerator, PageServerLoad } from "./$types";
 

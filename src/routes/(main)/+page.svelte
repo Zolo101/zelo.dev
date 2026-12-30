@@ -1,7 +1,7 @@
 <script lang="ts">
     import type { PageData } from "./$types";
-    import Ware from "$lib/components/Ware.svelte";
-    import globe from "$lib/assets/globe.gif";
+    import Ware from "#lib/components/Ware.svelte";
+    import globe from "#lib/assets/globe.gif";
     let { data }: { data: PageData } = $props();
     const { wares } = $derived(data);
 </script>

@@ -1,5 +1,5 @@
 <script lang="ts">
-    import evil from "$lib/assets/EA.png?enhanced";
+    import evil from "#lib/assets/EA.png?enhanced";
 
     import type { PageProps } from "./$types";
 
@@ -88,11 +88,6 @@
 
     h1 {
         font-size: 6rem;
-        font-weight: bold;
-    }
-
-    h2 {
-        font-size: 2rem;
         font-weight: bold;
     }
 

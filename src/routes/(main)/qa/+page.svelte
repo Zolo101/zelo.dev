@@ -1,10 +1,8 @@
 <script lang="ts">
     import { onMount } from "svelte";
-    import * as publicEnv from "$env/static/public";
-    import { getLiveQuestions } from "$lib/live-content";
-    import { submitQuestion } from "$lib/submit-question";
+    import { getLiveQuestions } from "#lib/live-content.ts";
+    import { submitQuestion } from "#lib/submit-question.ts";
 
-    const env: Record<string, string> = { ...publicEnv };
     const baseURL = "https://cdn.zelo.dev";
     const endpoint = `${baseURL.replace(/\/$/, "")}/api/collections/qa/records`;
     let questions = $state<Awaited<ReturnType<typeof getLiveQuestions>>>([]);

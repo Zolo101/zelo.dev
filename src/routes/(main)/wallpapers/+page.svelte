@@ -1,5 +1,5 @@
 <script lang="ts">
-    import SnapshotImage from "$lib/components/SnapshotImage.svelte";
+    import SnapshotImage from "#lib/components/SnapshotImage.svelte";
     import type { PageProps } from "./$types";
 
     let { data }: PageProps = $props();
@@ -96,19 +96,6 @@
         border-right: 0rem solid;
         box-shadow: 0rem 0rem black;
         transform: translateY(0.4rem) translateX(0.4rem);
-    }
-
-    @keyframes rainbow {
-        0% {
-            color: hsl(0deg, 0%, 0%);
-        }
-        100% {
-            color: hsl(0deg, 0%, 50%);
-        }
-    }
-
-    .rainbow {
-        animation: rainbow 1s linear infinite alternate;
     }
 
     .new {

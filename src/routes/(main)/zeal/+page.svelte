@@ -1,9 +1,9 @@
 <script lang="ts">
     import type { PageProps } from "./$types";
-    import noteIcon from "$lib/assets/zeal/note.png?enhanced";
-    import articleIcon from "$lib/assets/zeal/article.png?enhanced";
-    import imageIcon from "$lib/assets/zeal/image.png?enhanced";
-    import newsIcon from "$lib/assets/zeal/news.png?enhanced";
+    import noteIcon from "#lib/assets/zeal/note.png?enhanced";
+    import articleIcon from "#lib/assets/zeal/article.png?enhanced";
+    import imageIcon from "#lib/assets/zeal/image.png?enhanced";
+    import newsIcon from "#lib/assets/zeal/news.png?enhanced";
 
     let { data }: PageProps = $props();
     const { zeals } = $derived(data);

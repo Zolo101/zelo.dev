@@ -13,12 +13,12 @@ import {
 } from "pixi.js";
 import dither from "./shaders/dither/dither";
 import { arrangeWithForces } from "./arrange";
-import renderScale from "$lib/assets/renderscale.webp?url";
-import fiveBeam from "$lib/assets/5beam/5beam.webp?url";
-import fiveBeamBox from "$lib/assets/5beam/box.webp?url";
-import fiveBeamCompanion from "$lib/assets/5beam/companion.webp?url";
-import fiveBeamMetal from "$lib/assets/5beam/metal.webp?url";
-import fiveBeamParcel from "$lib/assets/5beam/parcel.webp?url";
+import renderScale from "#lib/assets/renderscale.webp?url";
+import fiveBeam from "#lib/assets/5beam/5beam.webp?url";
+import fiveBeamBox from "#lib/assets/5beam/box.webp?url";
+import fiveBeamCompanion from "#lib/assets/5beam/companion.webp?url";
+import fiveBeamMetal from "#lib/assets/5beam/metal.webp?url";
+import fiveBeamParcel from "#lib/assets/5beam/parcel.webp?url";
 type Animation = (app: Application, meta?: { dark: boolean }) => void;
 
 function randomColor() {

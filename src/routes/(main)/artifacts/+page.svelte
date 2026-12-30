@@ -1,10 +1,8 @@
 <script lang="ts">
     import { onMount } from "svelte";
-    import * as publicEnv from "$env/static/public";
-    import Post from "$lib/components/Post.svelte";
-    import { getLiveArtifacts } from "$lib/live-content";
+    import Post from "#lib/components/Post.svelte";
+    import { getLiveArtifacts } from "#lib/live-content.ts";
 
-    const env: Record<string, string> = { ...publicEnv };
     const baseURL = "https://cdn.zelo.dev";
     let artifacts = $state<Awaited<ReturnType<typeof getLiveArtifacts>>>([]);
     let loading = $state(true);

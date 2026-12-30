@@ -1,8 +1,5 @@
 <script lang="ts">
-    import ExternalLink from "$lib/components/ExternalLink.svelte";
-    import type { PageProps } from "./$types";
-
-    let { data }: PageProps = $props();
+    import ExternalLink from "#lib/components/ExternalLink.svelte";
 
     function oklchToLinearSRGB(L: number, C: number, hDegrees: number): [number, number, number] {
         const h = (hDegrees * Math.PI) / 180;

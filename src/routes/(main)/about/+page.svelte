@@ -1,7 +1,7 @@
 <script lang="ts">
-    import discord from "$lib/assets/logos/discord.svg";
-    // import bluesky from "$lib/assets/logos/bluesky.svg";
-    import ExternalLink from "$lib/components/ExternalLink.svelte";
+    import discord from "#lib/assets/logos/discord.svg";
+    // import bluesky from "#lib/assets/logos/bluesky.svg";
+    import ExternalLink from "#lib/components/ExternalLink.svelte";
 </script>
 
 <div class="text-2xl">

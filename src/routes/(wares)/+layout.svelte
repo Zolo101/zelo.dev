@@ -1,10 +1,10 @@
 <script lang="ts">
     import "../../app.css";
     import type { LayoutProps } from "./$types";
-    import favicon from "$lib/assets/favicon.png";
-    import Logo from "$lib/assets/zelo_logo.svelte";
-    import github from "$lib/assets/logos/github.svg";
-    import bluesky from "$lib/assets/logos/bluesky.svg";
+    import favicon from "#lib/assets/favicon.png";
+    import Logo from "#lib/assets/zelo_logo.svelte";
+    import github from "#lib/assets/logos/github.svg";
+    import bluesky from "#lib/assets/logos/bluesky.svg";
     import { onNavigate } from "$app/navigation";
     let { data, children }: LayoutProps = $props();
 
@@ -70,7 +70,7 @@
     </main>
     <footer class="container m-auto">
         <enhanced:img
-            src="$lib/assets/zelodev_footer.png?quality=85"
+            src="#lib/assets/zelodev_footer.png?quality=85"
             alt=""
             class="footer-image"
             fetchpriority="high"
